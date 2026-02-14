@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For My Love ❤️</title>
+
+<style>
+body{
+  margin:0;
+  text-align:center;
+  font-family: Arial;
+  background: linear-gradient(45deg,#ff758c,#ff7eb3,#ffb199);
+  color:white;
+}
+
+#login{
+  margin-top:120px;
+}
+
+input{
+  padding:12px;
+  border-radius:25px;
+  border:none;
+  font-size:16px;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:white;
+  color:#ff4d6d;
+  font-size:16px;
+  cursor:pointer;
+}
+
+#loveMessage{
+  display:none;
+  padding:40px;
+  font-size:28px;
+  animation: fade 2s;
+}
+
+#gallery{
+  display:none;
+  padding:20px;
+}
+
+.photo{
+  margin:40px 0;
+}
+
+.photo img{
+  width:300px;
+  border-radius:20px;
+  box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.caption{
+  margin-top:15px;
+  font-size:18px;
+}
+
+@keyframes fade{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="login">
+<h2>اكتب كلمة السر يا روحي 💋</h2>
+<input type="password" id="pass">
+<button onclick="check()">دخول</button>
+</div>
+
+<div id="loveMessage">
+💖 بحبك من 4 سنين...  
+وكل يوم بحبك أكتر من اليوم اللي قبله،  
+وجودك
